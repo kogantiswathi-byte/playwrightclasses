@@ -30,4 +30,5 @@ for(let i=0;i<totalcount;i++)
 //video ps04
 //getByPlaceholder()=used to locate element by placeholder text
 //waitfor selector()=used to wait for the element to be present in the DOM before performing any action.
+//locator()=used to locate the element in DOM
 
